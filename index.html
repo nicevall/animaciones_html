@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motion UI Library - Sistema de Micro-interacciones</title>
+    <link rel="stylesheet" href="motion-library.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header anim-fade-up">
+            <div class="header-content">
+                <h1 class="header-title">Motion UI Library</h1>
+                <p class="header-subtitle">Sistema modular de micro-interacciones para interfaces modernas</p>
+            </div>
+            <div class="header-badge">
+                <span class="badge">v1.0</span>
+            </div>
+        </header>
+
+        <!-- Módulo A: Feedback de Acción -->
+        <section class="module anim-fade-up" style="animation-delay: 0.1s;">
+            <div class="module-header">
+                <span class="module-badge">Módulo A</span>
+                <h2 class="module-title">Feedback de Acción</h2>
+                <p class="module-description">Micro-interacciones que confirman la acción del usuario de forma instantánea</p>
+            </div>
+            
+            <div class="demo-grid">
+                <!-- Ripple Effect -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Ripple Effect</h3>
+                        <code class="demo-class">.btn-ripple</code>
+                    </div>
+                    <div class="demo-content">
+                        <button class="btn btn-ripple">Click Me</button>
+                        <button class="btn btn-ripple btn-secondary">Secondary</button>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 600ms</span>
+                        <span class="spec-item">📐 Cubic-bezier</span>
+                    </div>
+                </div>
+
+                <!-- Scale Bounce -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Scale Bounce</h3>
+                        <code class="demo-class">.btn-bounce</code>
+                    </div>
+                    <div class="demo-content">
+                        <button class="btn btn-bounce">Press Down</button>
+                        <button class="btn btn-bounce btn-accent">Accent Style</button>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 300ms</span>
+                        <span class="spec-item">🎯 Scale: 0.95</span>
+                    </div>
+                </div>
+
+                <!-- Pulse Effect -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Pulse Feedback</h3>
+                        <code class="demo-class">.btn-pulse</code>
+                    </div>
+                    <div class="demo-content">
+                        <button class="btn btn-pulse">Hover Here</button>
+                        <div class="icon-btn btn-pulse">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 400ms</span>
+                        <span class="spec-item">🔄 Infinite pulse</span>
+                    </div>
+                </div>
+
+                <!-- Magnetic Effect -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Magnetic Hover</h3>
+                        <code class="demo-class">.btn-magnetic</code>
+                    </div>
+                    <div class="demo-content">
+                        <button class="btn btn-magnetic">Magnetic</button>
+                        <button class="btn btn-magnetic btn-dark">Dark Mode</button>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 250ms</span>
+                        <span class="spec-item">🧲 Transform-based</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Módulo B: Estados de Espera -->
+        <section class="module anim-fade-up" style="animation-delay: 0.2s;">
+            <div class="module-header">
+                <span class="module-badge">Módulo B</span>
+                <h2 class="module-title">Estados de Espera (Loaders)</h2>
+                <p class="module-description">Componentes de carga que mantienen al usuario informado durante procesos</p>
+            </div>
+            
+            <div class="demo-grid">
+                <!-- Orbital Loader -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Orbital Loader</h3>
+                        <code class="demo-class">.loader-orbital</code>
+                    </div>
+                    <div class="demo-content loader-showcase">
+                        <div class="loader-orbital">
+                            <div class="orbit"></div>
+                            <div class="orbit"></div>
+                            <div class="orbit"></div>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 1.5s loop</span>
+                        <span class="spec-item">⚡ CSS-only</span>
+                    </div>
+                </div>
+
+                <!-- Progress Wave -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Wave Progress</h3>
+                        <code class="demo-class">.loader-wave</code>
+                    </div>
+                    <div class="demo-content loader-showcase">
+                        <div class="loader-wave">
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 1.2s stagger</span>
+                        <span class="spec-item">📊 5 bars</span>
+                    </div>
+                </div>
+
+                <!-- Skeleton Screen -->
+                <div class="demo-card demo-card-wide">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Skeleton Screen</h3>
+                        <code class="demo-class">.skeleton</code>
+                    </div>
+                    <div class="demo-content">
+                        <div class="skeleton-container">
+                            <div class="skeleton skeleton-circle"></div>
+                            <div class="skeleton-text-group">
+                                <div class="skeleton skeleton-text skeleton-title"></div>
+                                <div class="skeleton skeleton-text"></div>
+                                <div class="skeleton skeleton-text skeleton-short"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 1.5s shimmer</span>
+                        <span class="spec-item">✨ Gradient animation</span>
+                    </div>
+                </div>
+
+                <!-- Dots Pulse -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Dots Pulse</h3>
+                        <code class="demo-class">.loader-dots</code>
+                    </div>
+                    <div class="demo-content loader-showcase">
+                        <div class="loader-dots">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 1.4s sequence</span>
+                        <span class="spec-item">🔵 Scale-based</span>
+                    </div>
+                </div>
+
+                <!-- Spinner Modern -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Modern Spinner</h3>
+                        <code class="demo-class">.loader-spinner</code>
+                    </div>
+                    <div class="demo-content loader-showcase">
+                        <div class="loader-spinner"></div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 1s rotation</span>
+                        <span class="spec-item">🎨 Custom gradient</span>
+                    </div>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="demo-card demo-card-wide">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Progress Bar</h3>
+                        <code class="demo-class">.progress-bar</code>
+                    </div>
+                    <div class="demo-content">
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 65%;">
+                                    <span class="progress-label">65%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 300ms ease</span>
+                        <span class="spec-item">📈 Dynamic width</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Módulo C: Transiciones -->
+        <section class="module anim-fade-up" style="animation-delay: 0.3s;">
+            <div class="module-header">
+                <span class="module-badge">Módulo C</span>
+                <h2 class="module-title">Entradas y Salidas (Transitions)</h2>
+                <p class="module-description">Transiciones elegantes para la aparición y desaparición de elementos</p>
+            </div>
+            
+            <div class="demo-grid">
+                <!-- Fade Up -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Fade Up</h3>
+                        <code class="demo-class">.anim-fade-up</code>
+                    </div>
+                    <div class="demo-content transition-showcase">
+                        <div class="transition-box anim-fade-up">
+                            <p>Aparece desde abajo</p>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 400ms</span>
+                        <span class="spec-item">↑ Y: 20px</span>
+                    </div>
+                </div>
+
+                <!-- Slide Right -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Slide Right</h3>
+                        <code class="demo-class">.anim-slide-right</code>
+                    </div>
+                    <div class="demo-content transition-showcase">
+                        <div class="transition-box anim-slide-right">
+                            <p>Desliza desde izquierda</p>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 350ms</span>
+                        <span class="spec-item">→ X: -30px</span>
+                    </div>
+                </div>
+
+                <!-- Scale In -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Scale In</h3>
+                        <code class="demo-class">.anim-scale-in</code>
+                    </div>
+                    <div class="demo-content transition-showcase">
+                        <div class="transition-box anim-scale-in">
+                            <p>Escala desde centro</p>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 300ms</span>
+                        <span class="spec-item">📏 Scale: 0.8</span>
+                    </div>
+                </div>
+
+                <!-- Rotate In -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Rotate In</h3>
+                        <code class="demo-class">.anim-rotate-in</code>
+                    </div>
+                    <div class="demo-content transition-showcase">
+                        <div class="transition-box anim-rotate-in">
+                            <p>Gira al aparecer</p>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 400ms</span>
+                        <span class="spec-item">🔄 -10deg</span>
+                    </div>
+                </div>
+
+                <!-- Flip In -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Flip In</h3>
+                        <code class="demo-class">.anim-flip-in</code>
+                    </div>
+                    <div class="demo-content transition-showcase">
+                        <div class="transition-box anim-flip-in">
+                            <p>Efecto flip 3D</p>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 500ms</span>
+                        <span class="spec-item">🎭 RotateY</span>
+                    </div>
+                </div>
+
+                <!-- Blur In -->
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Blur In</h3>
+                        <code class="demo-class">.anim-blur-in</code>
+                    </div>
+                    <div class="demo-content transition-showcase">
+                        <div class="transition-box anim-blur-in">
+                            <p>Enfoque gradual</p>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ 400ms</span>
+                        <span class="spec-item">💫 Blur: 10px</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Composiciones Complejas -->
+        <section class="module anim-fade-up" style="animation-delay: 0.4s;">
+            <div class="module-header">
+                <span class="module-badge">Bonus</span>
+                <h2 class="module-title">Composiciones Avanzadas</h2>
+                <p class="module-description">Combinaciones de animaciones para experiencias más ricas</p>
+            </div>
+            
+            <div class="demo-grid">
+                <!-- Card Stack -->
+                <div class="demo-card demo-card-wide">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Card Stack Animation</h3>
+                        <code class="demo-class">.card-stack</code>
+                    </div>
+                    <div class="demo-content">
+                        <div class="card-stack">
+                            <div class="stack-card anim-fade-up" style="animation-delay: 0s;">
+                                <div class="card-icon">📊</div>
+                                <h4>Analytics</h4>
+                            </div>
+                            <div class="stack-card anim-fade-up" style="animation-delay: 0.1s;">
+                                <div class="card-icon">🎨</div>
+                                <h4>Design</h4>
+                            </div>
+                            <div class="stack-card anim-fade-up" style="animation-delay: 0.2s;">
+                                <div class="card-icon">⚡</div>
+                                <h4>Performance</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ Staggered 100ms</span>
+                        <span class="spec-item">🎬 Orchestrated</span>
+                    </div>
+                </div>
+
+                <!-- Notification -->
+                <div class="demo-card demo-card-wide">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Toast Notification</h3>
+                        <code class="demo-class">.toast</code>
+                    </div>
+                    <div class="demo-content">
+                        <button class="btn btn-ripple" onclick="showToast()">Mostrar Notificación</button>
+                        <div id="toast-container"></div>
+                    </div>
+                    <div class="demo-specs">
+                        <span class="spec-item">⏱️ Slide + Fade</span>
+                        <span class="spec-item">🔔 Auto-dismiss</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer anim-fade-up" style="animation-delay: 0.5s;">
+            <div class="footer-content">
+                <p class="footer-text">Motion UI Library - Desarrollado con principios de diseño centrado en el usuario</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Documentación</a>
+                    <a href="#" class="footer-link">GitHub</a>
+                    <a href="#" class="footer-link">Licencia MIT</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Ripple effect implementation
+        document.querySelectorAll('.btn-ripple').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.classList.add('ripple');
+                
+                this.appendChild(ripple);
+                
+                setTimeout(() => ripple.remove(), 600);
+            });
+        });
+
+        // Toast notification
+        function showToast() {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = 'toast anim-slide-right';
+            toast.innerHTML = `
+                <div class="toast-icon">✓</div>
+                <div class="toast-content">
+                    <div class="toast-title">Operación exitosa</div>
+                    <div class="toast-message">Los cambios se guardaron correctamente</div>
+                </div>
+            `;
+            
+            container.appendChild(toast);
+            
+            setTimeout(() => {
+                toast.style.animation = 'slideOutRight 300ms cubic-bezier(0.4, 0, 0.2, 1) forwards';
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        // Simulate progress bar animation
+        window.addEventListener('load', () => {
+            const progressFill = document.querySelector('.progress-fill');
+            if (progressFill) {
+                setTimeout(() => {
+                    progressFill.style.width = '85%';
+                    progressFill.querySelector('.progress-label').textContent = '85%';
+                }, 1000);
+            }
+        });
+    </script>
+</body>
+</html>
